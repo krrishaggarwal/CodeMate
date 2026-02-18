@@ -1,0 +1,111 @@
+/* Explore.css */
+
+.explore-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.explore-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #1e88e5;
+}
+
+.message {
+  text-align: center;
+  color: #d9534f;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+/* Developer Grid */
+.developer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Developer Card */
+.developer-card {
+  background: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.developer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.developer-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  color: #1f2937;
+}
+
+.developer-card p {
+  margin: 0.3rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Skills */
+.dev-skills {
+  font-size: 0.9rem;
+  color: #1e88e5;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* Button */
+.developer-card button {
+  margin-top: 1rem;
+  background: #1e88e5;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.developer-card button:hover {
+  background: #1565c0;
+}
+
+/* Dark Mode */
+body.dark .explore-container h1 {
+  color: #90caf9;
+}
+
+body.dark .developer-card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: #ddd;
+}
+
+body.dark .developer-card h3 {
+  color: #e3f2fd;
+}
+
+body.dark .developer-card p {
+  color: #ccc;
+}
+
+body.dark .dev-skills {
+  color: #64b5f6;
+}
+
+body.dark .developer-card button {
+  background: #64b5f6;
+  color: #fff;
+}
+
+body.dark .developer-card button:hover {
+  background: #42a5f5;
+}

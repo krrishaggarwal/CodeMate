@@ -1,0 +1,33 @@
+{
+  "name": "codemate",
+  "version": "1.0.0",
+  "description": "Backend API for CodeMate - A developer portfolio and networking platform.",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Krrish Aggarwal",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.16.1",
+    "morgan": "^1.10.0",
+    "pdfkit": "^0.17.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krrishaggarwal/CodeMate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/krrishaggarwal/CodeMate/issues"
+  },
+  "homepage": "https://github.com/krrishaggarwal/CodeMate#readme"
+}

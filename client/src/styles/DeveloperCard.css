@@ -1,0 +1,100 @@
+/* DeveloperCard.css */
+
+.developer-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.developer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.dev-image img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.8rem;
+  border: 3px solid #1e88e5;
+}
+
+.developer-card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.dev-bio {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.dev-skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.skill-tag {
+  background: #e3f2fd;
+  color: #1e88e5;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.developer-card button {
+  background: #1e88e5;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 600;
+}
+
+.developer-card button:hover {
+  background: #1565c0;
+  box-shadow: 0 0 8px rgba(30, 136, 229, 0.4);
+}
+
+/* ==========================
+   Dark Mode
+========================== */
+body.dark .developer-card {
+  background: #1f2937;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .developer-card h3 {
+  color: #e5e7eb;
+}
+
+body.dark .dev-bio {
+  color: #9ca3af;
+}
+
+body.dark .skill-tag {
+  background: #2a3a4b;
+  color: #90caf9;
+}
+
+body.dark .developer-card button {
+  background: #42a5f5;
+}
+
+body.dark .developer-card button:hover {
+  background: #64b5f6;
+  box-shadow: 0 0 10px #1e88e5;
+}

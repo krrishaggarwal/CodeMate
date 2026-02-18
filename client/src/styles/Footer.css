@@ -1,0 +1,96 @@
+/* ===========================
+   Footer Styles
+=========================== */
+
+/* Footer container */
+.footer {
+  background-color: #ffffff;
+  /* Light mode */
+  color: #1f2937;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #1e88e5;
+  /* Blue border on all sides */
+  box-sizing: border-box;
+  margin-top: auto;
+  transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+  font-weight: 600;
+  /* Default bold for footer */
+}
+
+/* ===========================
+   Logo and Tagline
+=========================== */
+.footer__left {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.footer__logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  /* Extra bold logo */
+  color: #1e88e5;
+  margin-bottom: 0.25rem;
+}
+
+/* ===========================
+   Navigation Links
+=========================== */
+.footer__links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.footer__links a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+  /* Bold links */
+  transition: color 0.3s ease;
+}
+
+.footer__links a:hover {
+  color: #1e88e5;
+}
+
+/* ===========================
+   Bottom Text
+=========================== */
+.footer__bottom {
+  font-size: 0.875rem;
+  color: #6b7280;
+  text-align: center;
+  font-weight: 600;
+  /* Bold bottom text */
+}
+
+/* ===========================
+   Dark Mode
+=========================== */
+body.dark .footer {
+  background-color: #000000;
+  color: #f3f4f6;
+  border: 2px solid #1e88e5;
+}
+
+body.dark .footer__logo {
+  color: #1e88e5;
+}
+
+body.dark .footer__links a {
+  color: #d1d5db;
+}
+
+body.dark .footer__links a:hover {
+  color: #1e88e5;
+}
+
+body.dark .footer__bottom {
+  color: #9ca3af;
+}

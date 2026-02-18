@@ -1,0 +1,63 @@
+
+@startchen
+
+entity USER{
+    U_id
+    Name
+    Email
+    Password
+    Bio
+    Skill
+    Location
+    Website
+    Github
+    LinkedIn
+    Avatar
+    Followers
+    Following
+    P_id
+    CreatedAt
+}
+
+entity Project{
+    P_id
+    Title
+    Description
+    Technologies
+    Github
+    Live
+}
+
+entity Comments{
+    C_id
+    U_id
+    Text
+    CreatedAt
+}
+
+entity Post{
+    U_id
+    Text
+    Image
+    Likes
+    C_id
+    CreatedAt
+}
+
+entity Message{
+    M_id
+    Sender_id
+    Receiver_id
+    Content
+    Timestamp
+}
+
+entity FollowRequest{
+    F_id
+    From_id
+    To_id
+    Status
+    RequestedAt
+}
+
+@endchen

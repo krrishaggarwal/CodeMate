@@ -1,0 +1,163 @@
+/* ======= NAVBAR BASE ======= */
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+/* ======= Logo ======= */
+.navbar-logo {
+  flex-shrink: 0;
+}
+
+.navbar-logo-img {
+  height: 50px;
+  width: 120px;
+}
+
+/* ======= Search Form ======= */
+.navbar-search-form {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin-left: 15%;
+}
+
+.navbar-search-input {
+  width: 90%;
+  max-width: 500px;
+  padding: 0.75rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1.1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.navbar-search-input:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.2);
+  outline: none;
+}
+
+/* ======= Nav Links ======= */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  flex-shrink: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #1e88e5;
+}
+
+/* ======= Hamburger ======= */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-toggle div {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  border-radius: 4px;
+}
+
+/* ======= Mobile ======= */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    background: white;
+    padding: 1rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    z-index: 99;
+    min-width: 160px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 0.5rem 0;
+  }
+
+  .navbar-search-form {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .navbar-search-input {
+    width: 100%;
+  }
+}
+
+/* ======= Dark Mode ======= */
+body.dark .navbar {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body.dark .navbar-logo-img {
+  filter: brightness(1.2);
+}
+
+body.dark .nav-links a {
+  color: #f3f4f6;
+}
+
+body.dark .nav-links a:hover {
+  color: #60a5fa;
+}
+
+body.dark .menu-toggle div {
+  background: #f3f4f6;
+}
+
+body.dark .navbar-search-input {
+  background: #121212;
+  color: #ddd;
+  border: 1px solid #333;
+}
+
+body.dark .navbar-search-input:focus {
+  border-color: #82aaff;
+  box-shadow: 0 0 0 3px rgba(130, 170, 255, 0.2);
+}
